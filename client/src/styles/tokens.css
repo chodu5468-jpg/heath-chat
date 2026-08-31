@@ -1,0 +1,57 @@
+/*
+  Palette — "Hearth"
+  Linen / Ink   — warm neutral base, light and dark
+  Brass         — primary accent (actions, links, active states)
+  Clay          — secondary accent (sent messages, warmth)
+  Moss          — the fixed brand panel on the auth screens
+*/
+:root {
+  --font-display: 'Spectral', Georgia, 'Times New Roman', serif;
+  --font-body: 'Karla', -apple-system, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 20px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 72px;
+
+  --shadow-soft: 0 1px 2px rgba(24, 20, 12, 0.06), 0 8px 24px rgba(24, 20, 12, 0.08);
+
+  /* fixed brand-panel colors, same in both themes */
+  --moss-900: #1c2620;
+  --moss-700: #2c3a30;
+  --linen-050: #f3efe6;
+
+  /* light theme */
+  --color-bg: #f3efe6;
+  --color-surface: #ffffff;
+  --color-surface-2: #eae3d3;
+  --color-border: #ddd3ba;
+  --color-text: #211f1a;
+  --color-text-muted: #6d6656;
+  --color-accent: #a8752b;
+  --color-accent-strong: #8f611f;
+  --color-accent-2: #8b4b3b;
+  --color-on-accent: #fff9ef;
+  --color-danger: #a4402c;
+}
+
+[data-theme='dark'] {
+  --color-bg: #1b1f1b;
+  --color-surface: #242923;
+  --color-surface-2: #2e332a;
+  --color-border: #3c4235;
+  --color-text: #f1ede1;
+  --color-text-muted: #a7a190;
+  --color-accent: #d3a24e;
+  --color-accent-strong: #e6b666;
+  --color-accent-2: #cc8468;
+  --color-on-accent: #241a0a;
+  --color-danger: #e0846d;
+}
